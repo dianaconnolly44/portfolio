@@ -1,27 +1,27 @@
 self.__precacheManifest = (self.__precacheManifest || []).concat([
   {
-    "revision": "68ec1424fa094162464bf000327f48ce",
+    "revision": "c5e03db9547202502c3a7e143184b50a",
     "url": "/index.html"
   },
   {
-    "revision": "ef09a2ab59aa33734369",
+    "revision": "7a318eb678835768e293",
     "url": "/static/css/2.b08f876a.chunk.css"
   },
   {
-    "revision": "19df1eaca178b425b218",
+    "revision": "ede815d2289c0f4e76cf",
     "url": "/static/css/main.6723a5a8.chunk.css"
   },
   {
-    "revision": "ef09a2ab59aa33734369",
-    "url": "/static/js/2.9fcf7189.chunk.js"
+    "revision": "7a318eb678835768e293",
+    "url": "/static/js/2.50d0c6bd.chunk.js"
   },
   {
     "revision": "928d7b5eb39d16fe9a880722c974b51e",
-    "url": "/static/js/2.9fcf7189.chunk.js.LICENSE.txt"
+    "url": "/static/js/2.50d0c6bd.chunk.js.LICENSE.txt"
   },
   {
-    "revision": "19df1eaca178b425b218",
-    "url": "/static/js/main.7c7ecc85.chunk.js"
+    "revision": "ede815d2289c0f4e76cf",
+    "url": "/static/js/main.ec2afb14.chunk.js"
   },
   {
     "revision": "4f2b1704eab49d50853b",
@@ -492,6 +492,18 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/static/media/AIcollage2.26a96b31.jpg"
   },
   {
+    "revision": "5670584cc83e7377c195360edf56e5f1",
+    "url": "/static/media/AIcollage_paperStacks.5670584c.webp"
+  },
+  {
+    "revision": "1df0e457ebc218450c5209efa89d8033",
+    "url": "/static/media/AIcollage_tinPhone.1df0e457.webp"
+  },
+  {
+    "revision": "7300b7dc9f16c9df5c3f1915106903f0",
+    "url": "/static/media/AIcollage_wave.7300b7dc.webp"
+  },
+  {
     "revision": "42ba4d8255ac6c090de9b09a68b27b06",
     "url": "/static/media/AIinTheWay.42ba4d82.webp"
   },
@@ -514,6 +526,18 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
   {
     "revision": "443c512ae830d0700461e7c987b60593",
     "url": "/static/media/CIAJflyers.443c512a.jpg"
+  },
+  {
+    "revision": "f2b87bc54712b180ec8b2bb5580cf857",
+    "url": "/static/media/Collage_Gyn_Guidelines.f2b87bc5.jpg"
+  },
+  {
+    "revision": "9b31081dc4207fc5f2304f67e2de168e",
+    "url": "/static/media/Collage_RedFlags_Inhaler.9b31081d.jpg"
+  },
+  {
+    "revision": "d7c4f553aa062a0ea82fb028845960e8",
+    "url": "/static/media/Collage_Vaccine_Hesitancy.d7c4f553.jpg"
   },
   {
     "revision": "c951880b225887bcb00172421eaada98",
@@ -656,6 +680,10 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/static/media/MRI_glitch.b0f70d15.jpeg"
   },
   {
+    "revision": "ecb12e5bf9effb211e75e1c179f2ea4c",
+    "url": "/static/media/McClinic.ecb12e5b.webp"
+  },
+  {
     "revision": "6809b5f78a2f6ec4e73bb14128fc9607",
     "url": "/static/media/NYE-small.6809b5f7.gif"
   },
@@ -698,6 +726,10 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
   {
     "revision": "2a20161b75459d385548a1f60f75ac6e",
     "url": "/static/media/US_vs_Austria_OR.2a20161b.jpg"
+  },
+  {
+    "revision": "9f7730b9d8077d7fe7c0b5126376225e",
+    "url": "/static/media/WIM_closedDoors.9f7730b9.jpg"
   },
   {
     "revision": "83a0b3de538ecd973ad00300255ddc50",
@@ -1426,6 +1458,10 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
   {
     "revision": "7120994fec741e1f217dc82cc8b66665",
     "url": "/static/media/dclogo.7120994f.gif"
+  },
+  {
+    "revision": "cf59307cba6521ee8e4f189d5e02957c",
+    "url": "/static/media/death_postponementss.cf59307c.jpg"
   },
   {
     "revision": "3d61e50c773e3e78e6a0f67bd94c9355",
@@ -2168,6 +2204,10 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/static/media/leave_the_nest.2a16483f.webp"
   },
   {
+    "revision": "bf98655b9ab00357a9e50d7af9818f10",
+    "url": "/static/media/legislation_inThe_room.bf98655b.webp"
+  },
+  {
     "revision": "aa11ddeec5e3fd9eaa5fbb932deaec5e",
     "url": "/static/media/lettering-board1.aa11ddee.jpg"
   },
@@ -2262,6 +2302,10 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
   {
     "revision": "b3ab85b645c93c64458db4b7df12ca7f",
     "url": "/static/media/logo.b3ab85b6.png"
+  },
+  {
+    "revision": "4236099f27e97bf4097ed06c3be7626e",
+    "url": "/static/media/maleOBss.4236099f.jpg"
   },
   {
     "revision": "67f78bdd84dd873785ae5c0403007021",
@@ -2606,6 +2650,10 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
   {
     "revision": "2207f09d16d35888807bc36fb8bafa53",
     "url": "/static/media/polishing_diamond_v2.2207f09d.webp"
+  },
+  {
+    "revision": "846dc369593ffcd465982cb484618b54",
+    "url": "/static/media/popUp_clipboardss.846dc369.jpg"
   },
   {
     "revision": "46a9b3fde022f5ca23dc097d436083f0",

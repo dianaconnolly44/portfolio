@@ -1662,6 +1662,78 @@ export const projects = {
 
 	/////////////////
 	
+	dox_popUp_clipboards: {
+		description: `The Integrity Crisis in American Healthcare`,
+		pic: 'dox/popUp_clipboardss.jpg',
+		link: ''
+	},
+
+	dox_death_postponement: {
+		description: `Time of Death`,
+		pic: 'dox/death_postponementss.jpg',
+		link: ''
+	},
+
+	dox_maleOB: {
+		description: `Can I Be Your Doctor?`,
+		pic: 'dox/maleOBss.jpg',
+		link: ''
+	},
+
+	dox_Collage_Gyn_Guidelines: {
+		description: `Endometriosis: What the Recent ACOG Guidelines Got Right — and What They Got Wrong`,
+		pic: 'dox/Collage_Gyn_Guidelines.jpg',
+		link: 'https://www.doximity.com/articles/532591bb-709d-4a43-9bb2-62caf3e50cda'
+	},
+
+	dox_Collage_RedFlags_Inhaler: {
+		description: `A New Category of “Inhaled Lung Wellness”`,
+		pic: 'dox/Collage_RedFlags_Inhaler.jpg',
+		link: ''
+	},
+
+	dox_Collage_Vaccine_Hesitancy: {
+		description: `Filling the Vaccine Recommendation Gap`,
+		pic: 'dox/Collage_Vaccine_Hesitancy.jpg',
+		link: 'https://www.doximity.com/articles/6544fe86-0b97-42a2-8567-5c3007c10ca8'
+	},
+
+	dox_McClinic: {
+		description: `Welcome to the McClinic`,
+		pic: 'dox/McClinic.webp',
+		link: '	https://opmed.doximity.com/articles/welcome-to-the-mcclinic'
+	},
+
+	dox_AIcollage_wave: {
+		description: `The AI Revolution We Really Need`,
+		pic: 'dox/AIcollage_wave.webp',
+		link: 'https://opmed.doximity.com/articles/the-ai-revolution-we-really-need'
+	},
+
+	dox_AIcollage_tinPhone: {
+		description: `The Irony of Increasing the Humanity in Medicine Using AI`,
+		pic: 'dox/AIcollage_tinPhone.webp',
+		link: 'https://opmed.doximity.com/articles/the-irony-of-increasing-the-humanity-in-medicine-using-ai'
+	},
+
+	dox_AIcollage_paperStacks: {
+		description: `AI Replaced the Parts of Medicine I Didn’t Like`,
+		pic: 'dox/AIcollage_paperStacks.webp',
+		link: 'https://opmed.doximity.com/articles/ai-replaced-the-parts-of-medicine-i-didn-t-like'
+	},
+
+	dox_WIM_closedDoors: {
+		description: `Before You Learn to Say No`,
+		pic: 'dox/WIM_closedDoors.jpg',
+		link: 'https://opmed.doximity.com/articles/before-you-learn-to-say-no'
+	},
+
+	dox_legislation_inThe_room: {
+		description: `Practicing Family Medicine in Florida’s Capital: How State Policy Shows Up in the Exam Room`,
+		pic: 'dox/legislation_inThe_room.webp',
+		link: 'https://opmed.doximity.com/articles/practicing-family-medicine-in-florida-s-capital-how-state-policy-shows-up-in-the-exam-room'
+	},
+
 	dox_self_collage: {
 		description: `‘I Should Do a Lot of Things’`,
 		pic: 'dox/self_collage.webp',
@@ -1690,7 +1762,7 @@ export const projects = {
 	dox_AIcollage2: {
 		description: `Are You Falling for AI's Journal Halo Effect?`,
 		pic: 'dox/AIcollage2.jpg',
-		link: ''
+		link: 'https://opmed.doximity.com/articles/are-you-falling-for-ai-s-journal-halo-effect'
 	},
 	dox_AIcollage1: {
 		description: `I Use AI to Run My Practice With Zero Employees`,
